@@ -47,7 +47,8 @@ redirect_from:
   </div>
 
   <div class="a-body">
-    <p>I am <strong>David Nanor</strong>, a <strong>Bachelor of Maritime Management (Captain Blend)</strong> student studying how shipping organizations prepare crews, lead safely, and adapt as vessels become more automated and sustainable.</p>
+    <p>I am <strong>David Nanor</strong>, a <strong>Bachelor of Maritime Management (Captain Blend)</strong> student.A maritime and human capital professional with over 24 years of experience in naval service, offshore operations, HR management, organisational development and higher education. Holds postgraduate qualifications in HRM and Organisational Development, with doctoral coursework in HRM.
+Research interests include maritime human capital, autonomous shipping, sustainability, institutional transformation and the future of work in Africa. Research methods include mixed methods, surveys, interviews, thematic analysis and policy/document analysis.</p>
 
     <h2>Focus Areas</h2>
     <ul>
