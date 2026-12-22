@@ -30,29 +30,36 @@ author_profile: false
 </style>
 
 <div class="r-hero">
-  <p class="r-kicker">Themes &amp; Projects</p>
+  <p class="r-kicker">Bachelor of Maritime Management &middot; Captain Blend</p>
   <h1>Research</h1>
-  <p>One sentence summarizing the big questions your research connects.</p>
+  <p>Human Resource Management, Maritime Management, and Autonomous Shipping.</p>
 </div>
 
 <div class="r-grid">
   <aside class="r-nav">
     <p class="r-kicker">Research Themes</p>
-    <a href="#theme-1">First research theme</a>
-    <a href="#theme-2">Second research theme</a>
+    <a href="#hrm">Human Resource Management</a>
+    <a href="#maritime-management">Maritime Management</a>
+    <a href="#autonomous-shipping">Autonomous Shipping</a>
   </aside>
 
   <div>
-    <section id="theme-1" class="r-item">
-      <p class="r-kicker">Subfield Label</p>
-      <h2>First Research Theme Title</h2>
-      <p>Short 2–3 sentence overview of the core problem, methods, and publications in this area.</p>
+    <section id="hrm" class="r-item">
+      <p class="r-kicker">People &amp; Crewing</p>
+      <h2>Human Resource Management</h2>
+      <p>Examining crew recruitment, retention, leadership, and training needs as vessel operations evolve and skill requirements shift across sea and shore teams.</p>
     </section>
 
-    <section id="theme-2" class="r-item">
-      <p class="r-kicker">Subfield Label</p>
-      <h2>Second Research Theme Title</h2>
-      <p>Short 2–3 sentence overview of ongoing projects, collaborations, or policy questions.</p>
+    <section id="maritime-management" class="r-item">
+      <p class="r-kicker">Operations &amp; Safety</p>
+      <h2>Maritime Management</h2>
+      <p>Exploring fleet coordination, safety culture, regulatory compliance, and decision-making between shipboard officers and shore-based management.</p>
+    </section>
+
+    <section id="autonomous-shipping" class="r-item">
+      <p class="r-kicker">Future Vessels</p>
+      <h2>Autonomous Shipping</h2>
+      <p>Investigating how automated bridge systems and remote operations reshape watchkeeping responsibilities, human-automation trust, and maritime governance.</p>
     </section>
   </div>
 </div>
