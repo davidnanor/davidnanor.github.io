@@ -30,36 +30,43 @@ author_profile: false
 </style>
 
 <div class="r-hero">
-  <p class="r-kicker">Themes & Projects</p>
+  <p class="r-kicker">Themes &amp; Projects</p>
   <h1>Research</h1>
-  <p>Human Capital & Autonomy, Maritime Education, Training & Transformation, AI & the Future of Maritime Work, Sustainability & Green Maritime Skills</p>
+  <p>Human Capital &amp; Autonomy, Maritime Education, Training &amp; Transformation, AI &amp; the Future of Maritime Work, Sustainability &amp; Green Maritime Skills</p>
 </div>
 
 <div class="r-grid">
   <aside class="r-nav">
     <p class="r-kicker">Research Themes</p>
-    <a href="#hrm">Human Resource Management</a>
-    <a href="#maritime-management">Maritime Management</a>
-    <a href="#autonomous-shipping">Autonomous Shipping</a>
+    <a href="#human-capital">Human Capital &amp; Autonomy</a>
+    <a href="#education">Maritime Education, Training &amp; Transformation</a>
+    <a href="#ai-work">AI &amp; the Future of Maritime Work</a>
+    <a href="#green-skills">Sustainability &amp; Green Maritime Skills</a>
   </aside>
 
   <div>
-    <section id="hrm" class="r-item">
-      <p class="r-kicker">People &amp; Crewing</p>
-      <h2>Human Resource Management</h2>
-      <p>Examining crew recruitment, retention, leadership, and training needs as vessel operations evolve and skill requirements shift across sea and shore teams.</p>
+    <section id="human-capital" class="r-item">
+      <p class="r-kicker">People &amp; Automation</p>
+      <h2>Human Capital &amp; Autonomy</h2>
+      <p>Examining crew roles, leadership, human-automation trust, and shore-side coordination as vessels adopt higher levels of autonomy.</p>
     </section>
 
-    <section id="maritime-management" class="r-item">
-      <p class="r-kicker">Operations &amp; Safety</p>
-      <h2>Maritime Management</h2>
-      <p>Exploring fleet coordination, safety culture, regulatory compliance, and decision-making between shipboard officers and shore-based management.</p>
+    <section id="education" class="r-item">
+      <p class="r-kicker">Learning &amp; Competence</p>
+      <h2>Maritime Education, Training &amp; Transformation</h2>
+      <p>Exploring how maritime curricula, simulator training, and upskilling programs adapt to evolving vessel and management demands.</p>
     </section>
 
-    <section id="autonomous-shipping" class="r-item">
-      <p class="r-kicker">Future Vessels</p>
-      <h2>Autonomous Shipping</h2>
-      <p>Investigating how automated bridge systems and remote operations reshape watchkeeping responsibilities, human-automation trust, and maritime governance.</p>
+    <section id="ai-work" class="r-item">
+      <p class="r-kicker">Digital Operations</p>
+      <h2>AI &amp; the Future of Maritime Work</h2>
+      <p>Investigating how AI-assisted decision tools reshape watchkeeping, safety management, and collaboration between ship and shore teams.</p>
+    </section>
+
+    <section id="green-skills" class="r-item">
+      <p class="r-kicker">Green Transition</p>
+      <h2>Sustainability &amp; Green Maritime Skills</h2>
+      <p>Studying the workforce competencies, operational practices, and training pathways needed to support decarbonization and sustainable shipping.</p>
     </section>
   </div>
 </div>
