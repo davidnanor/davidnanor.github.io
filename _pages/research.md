@@ -30,9 +30,9 @@ author_profile: false
 </style>
 
 <div class="r-hero">
-  <p class="r-kicker">Bachelor of Maritime Management &middot; Captain Blend</p>
+  <p class="r-kicker">Themes & Projects</p>
   <h1>Research</h1>
-  <p>Human Resource Management, Maritime Management, and Autonomous Shipping.</p>
+  <p>Human Capital & Autonomy, Maritime Education, Training & Transformation, AI & the Future of Maritime Work, Sustainability & Green Maritime Skills</p>
 </div>
 
 <div class="r-grid">
