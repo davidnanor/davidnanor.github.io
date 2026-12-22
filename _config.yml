@@ -24,13 +24,13 @@ repository               : "davidnanor/davidnanor.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "David Nanor"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "Bachelor of Maritime Management (Captainin Blend)"
+  location         : "Finland"
+  employer         : "Novia University of Applied Sciences"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "davenanor@gmail.com, david.nanor@edu.novia.fi" 
 
   # Academic websites
   academia         : # URL
