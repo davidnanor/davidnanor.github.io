@@ -51,10 +51,10 @@ redirect_from:
 
     <h2>Focus Areas</h2>
     <ul>
-      <li><strong>Human Resource Management </strong> — crew roles, leadership, and Training & Development</li>
-      <li><strong>Maritime Education, Training &amp</strong> — preparing seafarers and managers for changing industry needs.</li>
-      <li><strong>Autonomous Shipping &amp; the Future of Maritime Work</strong> — how digital decision tools reshape watchkeeping and safety management. </li>
-      <li><strong>Sustainability &amp; Green Maritime Skills</strong> — building workforce readiness for decarbonization.</li>
+      <li><strong>Human Resource Management </strong> — Crew Roles, Leadership, and Training & Development</li>
+      <li><strong>Maritime Education & Training</strong> — Preparing Seafarers and Managers for Changing Industry Needs.</li>
+      <li><strong>Autonomous Shipping &amp; the Future of Maritime Work</strong> —How Digital Decision Tools Reshape Watchkeeping and Safety Management. </li>
+      <li><strong>Sustainability &amp; Green Maritime Skills</strong> — Building Workforce Readiness for Decarbonization.</li>
     </ul>
 
     <p>Explore my <a href="/research/">Research</a> page for a closer look at each theme and ongoing work.</p>
