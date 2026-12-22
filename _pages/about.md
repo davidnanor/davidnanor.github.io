@@ -43,7 +43,7 @@ redirect_from:
   <div class="a-hero">
     <p class="a-kicker">Bachelor of Maritime Management &middot; Captain Blend</p>
     <h1>David Nanor</h1>
-    <p>Exploring people, leadership, education, and technology across the future of maritime operations.</p>
+    <p>Human Resource Management| Maritime Education & Training | Autonomous Sipping & the Future of Maritime Work | Sustainability & Green Maritime Skills</p>
   </div>
 
   <div class="a-body">
