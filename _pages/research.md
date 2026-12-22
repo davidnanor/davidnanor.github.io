@@ -32,14 +32,14 @@ author_profile: false
 <div class="r-hero">
   <p class="r-kicker">Themes &amp; Projects</p>
   <h1>Research</h1>
-  <p>Human Resource Management| Maritime Education & Training | Autonomous Shipping & the Future of Maritime Work | Sustainability & Green Maritime Skills</p>
+  <p>Human Resource Management | Maritime Education & Training | Autonomous Shipping & the Future of Maritime Work | Sustainability & Green Maritime Skills</p>
 </div>
 
 <div class="r-grid">
   <aside class="r-nav">
     <p class="r-kicker">Research Themes</p>
     <a href="#human-capital">Human Resource Management</a>
-    <a href="#education">Maritime Education, Training &amp; Transformation</a>
+    <a href="#education">Maritime Education & Training</a>
     <a href="#ai-work">Autonomous Shipping &amp; the Future of Maritime Work</a>
     <a href="#green-skills">Sustainability &amp; Green Maritime Skills</a>
   </aside>
@@ -59,7 +59,7 @@ author_profile: false
 
     <section id="ai-work" class="r-item">
       <p class="r-kicker">Digital Operations</p>
-      <h2>AI &amp; the Future of Maritime Work</h2>
+      <h2>Autonomous Shipping &amp; the Future of Maritime Work</h2>
       <p>Investigating how AI-assisted decision tools reshape watchkeeping, safety management, and collaboration between ship and shore teams.</p>
     </section>
 
