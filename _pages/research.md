@@ -32,15 +32,15 @@ author_profile: false
 <div class="r-hero">
   <p class="r-kicker">Themes &amp; Projects</p>
   <h1>Research</h1>
-  <p>Human Resource Management| Maritime Education & Training | Autonomous Sipping & the Future of Maritime Work | Sustainability & Green Maritime Skills</p>
+  <p>Human Resource Management| Maritime Education & Training | Autonomous Shipping & the Future of Maritime Work | Sustainability & Green Maritime Skills</p>
 </div>
 
 <div class="r-grid">
   <aside class="r-nav">
     <p class="r-kicker">Research Themes</p>
-    <a href="#human-capital">Human Capital &amp; Autonomy</a>
+    <a href="#human-capital">Human Resource Management</a>
     <a href="#education">Maritime Education, Training &amp; Transformation</a>
-    <a href="#ai-work">AI &amp; the Future of Maritime Work</a>
+    <a href="#ai-work">Autonomous Shipping &amp; the Future of Maritime Work</a>
     <a href="#green-skills">Sustainability &amp; Green Maritime Skills</a>
   </aside>
 
