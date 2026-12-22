@@ -47,13 +47,13 @@ redirect_from:
   </div>
 
   <div class="a-body">
-    <p>I am <strong>David Nanor</strong>, a <strong>Bachelor of Maritime Management (Captain Blend)</strong> student.A maritime and human capital professional with over 24 years of experience in naval service, offshore operations, HR management, organisational development and higher education. Holds postgraduate qualifications in HRM and Organisational Development, with doctoral coursework in HRM.Research interests include maritime human capital, autonomous shipping, sustainability, institutional transformation and the future of work in Africa. Research methods include mixed methods, surveys, interviews, thematic analysis and policy/document analysis. </p>
+    <p>I am <strong>David Nanor</strong>, a <strong>Bachelor of Maritime Management (Captain Blend)</strong> student. A maritime and human capital professional with over 24 years of experience in naval service, offshore operations, HR management, organisational development and higher education. Holds postgraduate qualifications in HRM and Organisational Development, with doctoral coursework in HRM.Research interests include maritime human capital, autonomous shipping, sustainability, institutional transformation and the future of work in Africa. Research methods include mixed methods, surveys, interviews, thematic analysis and policy/document analysis. </p>
 
     <h2>Focus Areas</h2>
     <ul>
-      <li><strong>Human Resource Management </strong> — crew roles, leadership, and Training, Development &amp. </li>
+      <li><strong>Human Resource Management </strong> — crew roles, leadership, and Training & Development</li>
       <li><strong>Maritime Education, Training &amp; Transformation</strong> — preparing seafarers and managers for changing industry needs.</li>
-      <li><strong>AI &amp; the Future of Maritime Work</strong> — how digital decision tools reshape watchkeeping and safety management.</li>
+      <li><strong>Autonomous Shipping &amp; the Future of Maritime Work</strong> — how digital decision tools reshape watchkeeping and safety management. </li>
       <li><strong>Sustainability &amp; Green Maritime Skills</strong> — building workforce readiness for decarbonization.</li>
     </ul>
 
