@@ -47,11 +47,11 @@ author_profile: false
   <div>
     <section id="human-capital" class="r-item">
       <p class="r-kicker">People &amp; Automation</p>
-      <h2>Human Capital &amp; Autonomy</h2>
-      <p>Examining crew roles, leadership, human-automation trust, and shore-side coordination as vessels adopt higher levels of autonomy.</p>
+      <h2>Human Resource Management</h2>
+      <p>Examining Crew Roles, Leadership, Human-Automation Trust, and Shore-Side Coordination as Vessels Adopt Higher Levels of Autonomy.</p>
     </section>
 
-    <section id="education" class="r-item">
+    <section id="Education" class="r-item">
       <p class="r-kicker">Learning &amp; Competence</p>
       <h2>Maritime Education, Training &amp; Transformation</h2>
       <p>Exploring how maritime curricula, simulator training, and upskilling programs adapt to evolving vessel and management demands.</p>
