@@ -23,26 +23,26 @@ repository               : "davidnanor/davidnanor.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpeg"
   name             : "David Nanor"
   pronouns         : # example: "she/her"  
-  bio              : "Bachelor of Maritime Management (Captainin Blend)"
+  bio              : "Bachelor of Maritime Management (Captain Blend)"
   location         : "Finland"
   employer         : "Novia University of Applied Sciences"
   uri              : # URL
-  email            : "davenanor@gmail.com, david.nanor@edu.novia.fi" 
+  email            : "davenanor@gmail.com" 
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=USSkdHQAAAAJ&hl=en&oi=ao"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
-  semantic         : # URL
-  ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : # URL
+  orcid            : "https://orcid.org/0000-0003-0337-9071"
+  semantic         :
+  ssrn             : 
+  pubmed           : 
+  researchgate     :
   scopus           : # URL
   zotero           : # URL
 
