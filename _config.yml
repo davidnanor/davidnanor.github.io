@@ -23,7 +23,7 @@ repository               : "davidnanor/davidnanor.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.jpeg"
+  avatar           : "avatar.jpeg"
   name             : "david Nanor"
   pronouns         : # example: "she/her"  
   bio              : "Bachelor of Maritime Management (Captain Blend)"
