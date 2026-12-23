@@ -26,13 +26,13 @@ author:
   avatar           : "david%20Nanor.jpeg"
   name             : "David Nanor"
   pronouns         : # example: "she/her"  
-  bio              : "Bachelor of Maritime Management (Captain Blend)"
+  bio              : "Bachelor of Maritime Management (Captain Blend), MA,MBA(HRM) PhD (Ongoing)"
   location         : "Finland"
   employer         : "Novia University of Applied Sciences"
   uri              : # URL
   email            : "davenanor@gmail.com" 
 
-  # Academic websites
+  # Academic websiteshttps://www.researchgate.net/profile/David-Nanor-2
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=USSkdHQAAAAJ&hl=en&oi=ao"
@@ -42,7 +42,7 @@ author:
   semantic         :
   ssrn             : 
   pubmed           : 
-  researchgate     :
+  researchgate     : "        
   scopus           : # URL
   zotero           : # URL
 
