@@ -1,13 +1,12 @@
 ---
-title: "Paper Title Number 5, with math $$E=mc^2$$"
+title: "SWOT Analysis of ChatGPT as used in Human Resource Practices"
 collection: publications
 category: conferences
-permalink: /publication/2025-06-08-paper-title-number-5
-excerpt: 'This paper is about a famous math equation, $$E=mc^2$$'
-date: 2024-02-17
-venue: 'GitHub Journal of Bugs'
-paperurl: 'https://academicpages.github.io/files/paper3.pdf'
-citation: 'Your Name, You. (2024). &quot;Paper Title Number 3.&quot; <i>GitHub Journal of Bugs</i>. 1(3).'
+permalink: /publication/2023-07-27-swot-analysis-chatgpt-hr-conference/
+excerpt: "Best Paper Award (HR Track) at the International Conference on Future Trends in Business (FTB-KSSIT), 27–29 July 2023."
+date: 2023-07-27
+venue: "International Conference on Future Trends in Business: Knowledge, Skills, Sustainability, Innovation and Technology (FTB-KSSIT)"
+citation: 'Nanor, D. (2023). "SWOT Analysis of ChatGPT as used in Human Resource Practices." International Conference on Future Trends in Business: Knowledge, Skills, Sustainability, Innovation and Technology (FTB-KSSIT), 27–29 July 2023. (Best Paper Award, HR Track).'
 ---
 
-Using [MathJax](https://www.mathjax.org/) in the description is supported - $$E=mc^2$$ - however, the use must be mindful that the default delimiters are `$$...$$` and `\\[...\\]` which differs from the `$...$` that is typically expected.
+Awarded Best Paper Award (HR Track) at the International Conference on Future Trends in Business: Knowledge, Skills, Sustainability, Innovation and Technology (FTB-KSSIT), held 27–29 July 2023.
