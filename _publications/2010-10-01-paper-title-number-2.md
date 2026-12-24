@@ -3,10 +3,10 @@ title: "Swot Analysis of ChatGPT Usage Among Employees"
 collection: publications
 category: manuscripts
 permalink: /publication/2025-12-12-swot-analysis-chatgpt-usage/
-excerpt: 'As a new technological tool being integrated into various human resource practices, a strengths, weaknesses, opportunities and threats (SWOT) analysis is required to help identify and improve its benefits and mitigate the problems associated with its usage in official duties. ChatGPT is noted to be a time saver and makes work more accessible'
+excerpt: "As a new technological tool being integrated into various human resource practices, a strengths, weaknesses, opportunities and threats (SWOT) analysis is required to help identify and improve its benefits and mitigate the problems associated with its usage in official duties. ChatGPT is noted to be a time saver and makes work more accessible"
 date: 2025-12-12
-venue: 'Journal of Educational Technology and Online Learning"
-paperurl: 'https://dergipark.org.tr/en/pub/jetol/article/1774638'
+venue: "Journal of Educational Technology and Online Learning"
+paperurl: 'https://dergipark.org.tr/en/pub/jetol/article/1774638"
 citation: 'Nanor, D. (2025). "Swot Analysis of ChatGPT Usage Among Employees." <i>Journal of Educational Technology and Online Learning</i>, 8(Special Issue)."
 ---
 
