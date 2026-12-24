@@ -6,7 +6,7 @@ permalink: /publication/2023-08-22-local-content-maritime-security/
 excerpt: "Explores youth-focused local content programmes as a long-term way to reduce piracy in the Gulf of Guinea."
 date: 2023-08-22
 venue: "Gulf Spectrum Journal"
-paperurl: "https://doi.org"
+paperurl: "https://gulfspectrumjournal.com"
 citation: 'Nanor, D., & Assi, V. E. (2023). "Local Content Development Programme as an Alternative Approach to Enhancing Maritime Security in the Gulf of Guinea Region." <i>Gulf Spectrum Journal</i>, 1(1). https://doi.org'
 ---
 
