@@ -14,5 +14,4 @@ Topics covered:
 * Hierarchy Of Strategic Intent
 * Organisational Appraisal
 * Corporate-Level Strategies
-* Merger & Acquisition
 ---
