@@ -1,20 +1,18 @@
 ---
-title: "Teaching experience 2"
+title: "Strategic Management"
 collection: teaching
-type: "Workshop"
-permalink: /teaching/2015-spring-teaching-1
-venue: "University 1, Department"
-date: 2015-01-01
-location: "City, Country"
+type: "Assistant Professor (2021-2023)"
+permalink: /teaching/2021-strategic-management-parul/
+venue: "Parul University, Faculty of Management Studies"
+date: 2020-12-31
+location: "Vadodara, Gujarat, India"
 ---
 
-This is a description of a teaching experience. You can use markdown like any other post.
+Taught Strategic Management as Assistant Professor (2021-2023).
 
-Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-======
+Topics covered:
+* Hierarchy Of Strategic Intent
+* Organisational Appraisal
+* Corporate-Level Strategies
+* Merger & Acquisition
+*
