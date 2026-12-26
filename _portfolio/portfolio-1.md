@@ -1,7 +1,13 @@
 ---
-title: "Portfolio item number 1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "Academic & Maritime Portfolio Website"
+excerpt: "Custom Jekyll and GitHub Pages site built with YAML configuration, SCSS styling, automated Actions deployment, and downloadable CV hosting."
 collection: portfolio
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+Designed and deployed this personal academic site using Jekyll, Markdown, YAML front matter, custom HTML/SCSS layout rules, and GitHub Actions continuous deployment.
+
+Key components built:
+* Structured publication and conference archives linked directly to journal pages and DOIs
+* Teaching history and upcoming writing archive
+* Hosted A4 PDF curriculum vitae (files/David Nanor-CV.pdf) linked from the landing page
+*
