@@ -8,6 +8,7 @@ redirect_from:
 ---
 
 {% include base_path %}
+[Download my CV (PDF)](/files/David%20Nanor-CV.pdf)
 
 Education
 ======
