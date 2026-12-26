@@ -1,5 +1,5 @@
 ---
-title: "Executive Training Programs in Human Resource Management"
+title: "Executive Training Programmes"
 collection: teaching
 type: "Lecturer/Facilitator (Part-Time)"
 permalink: /teaching/2013-logos-business-school-hrm/
