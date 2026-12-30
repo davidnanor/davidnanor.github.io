@@ -478,3 +478,4 @@ redirect_from:
   </div>
 
 </div>
+{% include newsletter.html %}
