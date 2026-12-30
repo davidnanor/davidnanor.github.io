@@ -7,7 +7,7 @@ tags:
   - autonomous-shipping
   - maritime-education
   - human-factors
-  ---
+---
 
 Digital decision-support tools help bridge teams spot traffic patterns and route risks earlier, but they do not replace human judgment. As automation grows, watchkeepers spend less time doing manual checks and more time monitoring alerts, verifying sensors, and stepping in when systems disagree.
 
