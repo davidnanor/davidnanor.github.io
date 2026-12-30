@@ -1,7 +1,7 @@
 <div style="border: 1px solid #d0d7de; padding: 1.25rem; margin-top: 2rem;">
   <h3 style="margin-top: 0;">Get New Notes by Email</h3>
   <p>Occasional short notes on maritime human capital, autonomous shipping, and green maritime skills. Double opt-in; unsubscribe anytime.</p>
-  <form action="https://buttondown.com" method="post" class="embeddable-buttondown-form">
+  <form method="post" class="embeddable-buttondown-form" onsubmit="this.action='//' + 'buttondown.com' + '/api/emails/embed-subscribe/davenanor';">
     <label for="bd-email">Email</label>
     <input type="email" name="email" id="bd-email" placeholder="you@example.com" required />
     <input type="hidden" value="1" name="embed" />
