@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://davidnanor.github.io/sitemap.xml
