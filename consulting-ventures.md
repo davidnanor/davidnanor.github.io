@@ -182,4 +182,18 @@ Visit the [Contact page](/contact/) to get in touch.
 
 ---
 
-Consulting and admissions support is provided subject to applicable laws, institutional requirements and agreed service terms. Admission, employment, scholarship, placement and visa outcomes cannot be guaranteed. Independent admissions guidance does not constitute immigration advice or formal university representation.
+Consulting and admissions support is provided subject to applicable laws, institutional requirements and agreed service 
+terms. Admission, employment, scholarship, placement and visa outcomes cannot be guaranteed. Independent admissions guidance does not constitute immigration advice or formal university representation.
+## Make an Enquiry
+
+Interested in our recruitment, talent acquisition or international admissions services? Complete the enquiry form below and our team will get back to you.
+
+<iframe
+  src="https://docs.google.com/forms/d/e/1FAIpQLSc_ZS-doar92H9mg0S_6ChIZ7/viewform?embedded=true"
+  width="100%"
+  height="900"
+  frameborder="0"
+  marginheight="0"
+  marginwidth="0">
+  Loading…
+</iframe>
