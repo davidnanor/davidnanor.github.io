@@ -186,14 +186,12 @@ Consulting and admissions support is provided subject to applicable laws, instit
 terms. Admission, employment, scholarship, placement and visa outcomes cannot be guaranteed. Independent admissions guidance does not constitute immigration advice or formal university representation.
 ## Make an Enquiry
 
-Interested in our recruitment, talent acquisition or international admissions services? Complete the enquiry form below and our team will get back to you.
+Interested in our recruitment, talent acquisition or international admissions services?
 
-<iframe
-  src="https://docs.google.com/forms/d/e/1FAIpQLSc_ZS-doar92H9mg0S_6ChIZ7/viewform?embedded=true"
-  width="100%"
-  height="900"
-  frameborder="0"
-  marginheight="0"
-  marginwidth="0">
-  Loading…
-</iframe>
+We welcome enquiries from employers, job seekers, universities, prospective students and international education partners.
+
+Click below to submit your enquiry. Our team will review your submission and get back to you.
+
+[*MAKE AN ENQUIRY HERE*](https://docs.google.com/forms/d/e/1FAIpQLSc_ZS-doar92H9mg0S_6ChIZ7OhOmD3felLfVSlG8-iu9qP1A/viewform?usp=sharing&ouid=106922703585865582915)
+
+We look forward to working with you.
